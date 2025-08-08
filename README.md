@@ -46,4 +46,4 @@ It includes:
 1. Clone the repository:
    ```bash
    git clone https://github.com/nadaahasabalah/sshoppingapp.git
-   cd YourRepoName
+  
